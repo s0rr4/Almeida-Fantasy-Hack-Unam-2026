@@ -7,7 +7,7 @@ El proyecto presenta una aventura de fantasía donde el jugador explora un mundo
 ### Características
 
 * Desarrollo realizado completamente en **Godot Engine**.
-* Ambientación de **fantasía medieval**.
+* Ambientación de **fantasía**.
 * Sistema de exploración y combate.
 * Diseño pensado para una **hackathon / game jam** universitaria.
 * Proyecto colaborativo creado para **Hack UNAM Godot Engine Edition**.
