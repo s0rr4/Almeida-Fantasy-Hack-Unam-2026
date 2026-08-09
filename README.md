@@ -1,6 +1,8 @@
 ### Hola javi
 ## Quien es Javi?
 
+un Pendejo
+
 ## Almeida Fantasy
 
 **Almeida Fantasy** es un videojuego desarrollado con **Godot Engine** para la convocatoria **Hack UNAM – Godot Engine Edition**.
